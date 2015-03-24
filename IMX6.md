@@ -7,7 +7,7 @@ mx6_qsb
 hid,1024,0x10000000,1G,0x00907000,0x31000
 /home/jeroen/software/u-boot-build/u-boot.imx:dcd
 /home/jeroen/software/linux-fslc/arch/arm/boot/zImage:load 12000000
-/home/jeroen/software/linux-fslc/arch/arm/boot/dts/imx6dmx6_qsb
+/home/jeroen/software/linux-fslc/arch/arm/boot/dts/imx6dl-nitrogen6x.dtb: load 13000000
 /home/jeroen/software/u-boot-build/u-boot.imx:clear_dcd,load,plug,jump header
 </pre>
 
