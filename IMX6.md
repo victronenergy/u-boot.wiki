@@ -2,12 +2,12 @@ The imx_usb tool can be used to upload binaries on the USB OTG, see https://gith
 
 A linux kernel can be loaded and jump to with an adjusted mx6_usb_work.conf, e.g.:
 
-<code>
+<file>
 mx6_qsb
 hid,1024,0x10000000,1G,0x00907000,0x31000
 /home/jeroen/software/u-boot-build/u-boot.imx:dcd
 /home/jeroen/software/linux-fslc/arch/arm/boot/zImage:load 12000000
 /home/jeroen/software/linux-fslc/arch/arm/boot/dts/imx6dmx6_qsb
-</code>
+</file>
 
 sudo ./imx_usb
