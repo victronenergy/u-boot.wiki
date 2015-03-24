@@ -11,4 +11,14 @@ hid,1024,0x10000000,1G,0x00907000,0x31000
 /home/jeroen/software/u-boot-build/u-boot.imx:clear_dcd,load,plug,jump header
 </pre>
 
-sudo ./imx_usb
+Loading can then simply be done with
+<code>sudo ./imx_usb</code>
+
+And from the u-boot console the preloaded linux image can be jumped into with
+<code>bootz 0x12000000 - 0x13000000</code>
+
+If there is a persistant storage this can be made the default boot with
+<pre>
+setenv bootcmd 'bootz 0x12000000 - 0x13000000'
+saveenv
+</pre>
