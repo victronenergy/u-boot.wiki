@@ -38,6 +38,20 @@ BOOT_MODE[1:0]  BT_FUSE_SEL Value  Boot Options Controlled By
 -------------------------------------------------------------
 </pre>
 
+In internal Boot mode BOOT_MODE[1:0] = 10, the BT_FUSE_SEL fuse
+determines whether the boot settings indicated by a Yes in the GPIO column are
+controlled by GPIO pins or eFUSE settings in the On-Chip OTP Controller (OCOTP).
+
+<pre>
+If BOOT_MODE[1:0] = 0b10
+   BT_FUSE_SEL = 0 Bits of SBMR are overridden by GPIO pins.
+   BT_FUSE_SEL = 1 Specific bits of SBMR are controlled by eFUSE settings.
+
+If BOOT_MODE[1:0] = 0b00
+   BT_FUSE_SEL = 0 BOOT configuration eFuses are not yet programmed. Boot flow jumps to serial downloader.
+   BT_FUSE_SEL = 1 BOOT configuration eFuses have been programmed. Regular boot flow is performed
+</pre>
+
 BOOT_CFG1[7:4]
 <pre>
 Boot Device
