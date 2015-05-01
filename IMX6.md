@@ -22,3 +22,12 @@ If there is a persistant storage this can be made the default boot with
 setenv bootcmd 'bootz 0x12000000 - 0x13000000'
 saveenv
 </pre>
+
+BOOT_CFG1[7:4]
+Boot Device
+0000 NOR/OneNAND (EIM)
+0001 Reserved
+0011 Serial ROM (I2C/SPI)
+010x SD/eSD/SDXC
+011x MMC/eMMC
+1xxx NAND
