@@ -23,6 +23,21 @@ setenv bootcmd 'bootz 0x12000000 - 0x13000000'
 saveenv
 </pre>
 
+Boot Options Control Selection
+<pre>
+BOOT_MODE[1:0]  BT_FUSE_SEL Value  Boot Options Controlled By
+-------------------------------------------------------------
+| 00            | 0                |  eFUSEs                |
+|               | 1                |                        |
+-------------------------------------------------------------
+| 01            | 0                |  GPIO pins             |
+|               | 1                |  eFUSEs                |
+-------------------------------------------------------------
+| 10            | 0                |  GPIO pins             |
+|               | 1                |  eFUSEs                |
+-------------------------------------------------------------
+</pre>
+
 BOOT_CFG1[7:4]
 <pre>
 Boot Device
