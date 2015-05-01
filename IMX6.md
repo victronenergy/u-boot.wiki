@@ -23,6 +23,7 @@ setenv bootcmd 'bootz 0x12000000 - 0x13000000'
 saveenv
 </pre>
 
+<pre>
 BOOT_CFG1[7:4]
 Boot Device
 0000 NOR/OneNAND (EIM)
@@ -31,3 +32,4 @@ Boot Device
 010x SD/eSD/SDXC
 011x MMC/eMMC
 1xxx NAND
+</pre>
