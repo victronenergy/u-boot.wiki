@@ -27,8 +27,8 @@ Boot Options Control Selection
 <pre>
 BOOT_MODE[1:0]  BT_FUSE_SEL Value  Boot Options Controlled By
 -------------------------------------------------------------
-| 00            | 0                |  eFUSEs                |
-|               | 1                |                        |
+| 00            | 0                |  serial downloader     |
+|               | 1                |  eFUSEs                |
 -------------------------------------------------------------
 | 01            | 0                |  GPIO pins             |
 |               | 1                |  eFUSEs                |
