@@ -62,3 +62,5 @@ Boot Device
 011x MMC/eMMC
 1xxx NAND
 </pre>
+
+kobs-ng init -x -v u-boot.imx
